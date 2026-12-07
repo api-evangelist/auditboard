@@ -72,6 +72,10 @@ AuditBoard (rebranded in 2026 as Optro) is an AI-powered GRC (governance, risk, 
 
 Everything profiled for AuditBoard is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/auditboard/](https://apis.io/providers/auditboard/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [AuditBoard API](https://apis.io/apis/auditboard/auditboard-api/) — Programmatic access to AuditBoard (Optro) GRC platform, documentation behind a login-gated ReadMe portal.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -80,14 +84,14 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Auditboard Domain Security](https://apis.io/security/auditboard/auditboard-domain-security/)
-- [Auditboard Trust Center](https://apis.io/security/auditboard/auditboard-trust-center/)
+- [AuditBoard Domain Security](https://apis.io/security/auditboard/auditboard-domain-security/)
+- [AuditBoard Trust Center](https://apis.io/security/auditboard/auditboard-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Auditboard Plans Pricing](https://apis.io/plans/auditboard/auditboard-plans-pricing/)
+- [AuditBoard Plans Pricing](https://apis.io/plans/auditboard/auditboard-plans-pricing/)
 
 ## Where to find this API
 
@@ -109,7 +113,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 16.8** — emerging · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 16.8** — emerging · rubric 0.26.0 · scored 2026-11-02
 
 | Facet | Score |
 |---|---|
@@ -143,6 +147,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
 
 **Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
